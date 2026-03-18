@@ -37,14 +37,7 @@ export default function LaClinicaPage() {
     <>
       <Navbar variant="light" />
 
-      <main className="pt-24 lg:pt-28 bg-bg-deep">
-        {/* Page title bar */}
-        <div className="bg-aqua py-4 px-6">
-          <p className="text-center font-body text-sm text-white font-medium tracking-wide">
-            Palma Dentistas en Palma de Mallorca
-          </p>
-        </div>
-
+      <main className="pt-28 lg:pt-32 bg-bg-deep">
         {/* Content */}
         <div className="max-w-4xl mx-auto px-6 lg:px-16 py-12 lg:py-16">
           <motion.h1

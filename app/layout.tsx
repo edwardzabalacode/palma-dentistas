@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { DM_Serif_Display, Inter } from "next/font/google";
 import "./globals.css";
+import ScrollToTop from "./components/ScrollToTop";
 
 const dmSerif = DM_Serif_Display({
   variable: "--font-heading",
   subsets: ["latin"],
   weight: ["400"],
-  style: ["normal", "italic"],
+  style: ["normal"],
 });
 
 const inter = Inter({
@@ -31,6 +32,7 @@ export default function RootLayout({
       <body
         className={`${dmSerif.variable} ${inter.variable} bg-bg-deep text-pearl font-body antialiased`}
       >
+        <ScrollToTop />
         {children}
       </body>
     </html>

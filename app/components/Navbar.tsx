@@ -127,7 +127,7 @@ export default function Navbar({ variant = "dark" }: { variant?: "dark" | "light
                 <Link
                   href={l.href}
                   onClick={() => setMobileOpen(false)}
-                  className="text-3xl font-heading italic text-pearl hover:text-aqua transition-colors"
+                  className="text-3xl font-heading text-pearl hover:text-aqua transition-colors"
                 >
                   {l.label}
                 </Link>
