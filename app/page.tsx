@@ -508,12 +508,13 @@ export default function PalmaDentistas() {
             initial={{ opacity: 0, scale: 0.97 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="flex flex-col items-center text-center px-8 py-10 md:px-14 md:py-14 lg:px-20 lg:py-16 rounded-3xl bg-white/15 backdrop-blur-xl border border-white/25"
+            className="flex flex-col items-center text-center px-6 py-10 md:px-14 md:py-14 lg:px-20 lg:py-16 rounded-3xl bg-white/15 backdrop-blur-xl border border-white/25 max-w-5xl w-full"
             style={{
               boxShadow:
                 "inset 0 1px 1px rgba(255,255,255,0.08), 0 16px 48px rgba(0,0,0,0.1)",
             }}
           >
+            {/* Badge */}
             <motion.div
               initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
               animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
@@ -522,46 +523,65 @@ export default function PalmaDentistas() {
             >
               <span className="w-2 h-2 rounded-full bg-aqua-light animate-pulse" />
               <span className="text-xs font-body font-medium text-white/90 tracking-wider uppercase">
-                Dentistas de confianza en Palma
+                Clínica Dental en Palma de Mallorca
               </span>
             </motion.div>
 
+            {/* Clinic name */}
             <h1
-              className="text-5xl sm:text-6xl md:text-8xl lg:text-9xl font-heading font-normal text-white leading-[0.95] tracking-tight mb-5"
+              className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-normal text-white leading-[1.1] tracking-tight mb-4"
               style={{
                 textShadow:
                   "0 2px 8px rgba(192,192,192,0.3), 0 0 40px rgba(255,255,255,0.1)",
               }}
             >
-              <WordReveal text="Tu Sonrisa," startDelay={0.3} />
+              <WordReveal text="Clínica dental Palma Dentistas" startDelay={0.3} />
               <br />
               <span className="italic text-aqua-light">
-                <WordReveal text="Nuestra Pasión" startDelay={0.8} />
+                <WordReveal text="Dr. Ruslan Caula" startDelay={0.7} />
               </span>
             </h1>
 
+            {/* Quote */}
             <motion.p
               initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
               animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-              transition={{ duration: 0.6, delay: 1.4 }}
-              className="text-sm sm:text-base md:text-lg font-body font-normal text-white/75 leading-relaxed max-w-xl mb-8"
+              transition={{ duration: 0.6, delay: 1.2 }}
+              className="font-heading italic text-base sm:text-lg md:text-xl text-white/80 leading-relaxed max-w-2xl mb-6"
               style={{ textShadow: "0 1px 4px rgba(0,0,0,0.4)" }}
             >
-              Clínica dental dirigida por el Dr. Ruslan Caula — tecnología de
-              última generación y atención personalizada en Palma de Mallorca.
+              &ldquo;La sonrisa de un cliente satisfecho, es una de las mejores
+              recompensas al esfuerzo por el trabajo bien hecho.&rdquo;
             </motion.p>
 
+            {/* Tech highlight */}
             <motion.div
               initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
               animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-              transition={{ duration: 0.6, delay: 1.6 }}
+              transition={{ duration: 0.6, delay: 1.5 }}
+              className="rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 px-6 py-4 mb-8 max-w-2xl"
+            >
+              <p className="font-body text-sm sm:text-base font-medium text-aqua-light mb-1">
+                Diagnósticos de precisión con la más alta tecnología
+              </p>
+              <p className="font-body text-xs sm:text-sm text-white/60 font-light">
+                Disponemos de TAC 3D, radiología digital, cámaras intraorales,
+                gafas de imagen estereoscópica, etc.
+              </p>
+            </motion.div>
+
+            {/* CTAs */}
+            <motion.div
+              initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
+              animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+              transition={{ duration: 0.6, delay: 1.8 }}
               className="flex flex-col sm:flex-row items-center gap-4"
             >
               <a
                 href="#contacto"
                 className="group bg-aqua hover:bg-aqua-light text-white rounded-full px-8 py-4 text-base font-medium font-body transition-all duration-300 hover:shadow-[0_0_30px_rgba(42,157,143,0.4)] flex items-center gap-2"
               >
-                Reserva tu Consulta
+                Pida una Cita Ahora
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </a>
               <a
